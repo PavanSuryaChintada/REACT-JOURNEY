@@ -1,0 +1,26 @@
+/* Write your code here. */
+.main-bg {
+  height: 100vh;
+  width: 100vw;
+  background-color: #0f172a;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin:12px;
+
+}
+.top-head {
+  font-family: 'Roboto';
+  font-weight: Bold;
+  color:#f8fafc;
+  justify-content: center;
+}
+.pics-div {
+  display: flex;
+  flex-direction: row;
+}
+.img-size {
+  height: 120px;
+  width: 120px;
+}
